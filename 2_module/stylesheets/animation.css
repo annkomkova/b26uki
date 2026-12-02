@@ -96,3 +96,47 @@
 .marquee_row--reverse:hover {
   animation-play-state: paused;
 }
+
+/* спрайты */
+@keyframes crystal {
+  0% {
+    background-position-y: 0;
+  }
+  100% {
+    background-position-y: 109.091%;
+  }
+  /* формула для покадровой анимайции, если мы указываем в steps в animation
+  нужное кол-во кадров: 
+  100% / (кол-во кадров - 1) * кол-во кадров
+  для кристалла будет так:
+  100% / (12 - 1) * 12 = 109.091 */
+}
+.crystal {
+  animation: crystal 1.2s infinite steps(12) alternate;
+}
+
+@keyframes blast-x {
+  0% {
+    background-position-x: 0;
+  }
+  100% {
+    background-position-x: 114.286%;
+  }
+}
+@keyframes blast-y {
+  0% {
+    background-position-y: 0;
+  }
+  100% {
+    background-position-y: 133.333%;
+  }
+}
+.blast {
+  animation:
+    blast-x 0.5s infinite steps(8),
+    blast-y 2s infinite steps(4);
+  animation-play-state: paused;
+}
+.blast:hover {
+  animation-play-state: running;
+}
