@@ -10,6 +10,7 @@ body {
   background-color: #f4f4f1;
   line-height: 1.5;
   font-size: 1rem;
+  overflow-x: hidden;
 }
 a {
   color: inherit;
@@ -227,6 +228,8 @@ header {
   border-radius: 1rem;
   display: flex;
   justify-content: center;
+  min-height: 10rem;
+  align-items: center;
 }
 .crystal {
   width: 14rem;
@@ -239,4 +242,34 @@ header {
   height: 10rem;
   background-image: url('../images/blast-151.png');
   background-size: 800% 400%;
+}
+.emoji,
+.emoji_eyes,
+.emoji_mouth {
+  background-image: url('../images/emoji-160.png');
+  background-size: 700% 100%;
+}
+.emoji {
+  width: 5rem;
+  height: 5rem;
+  position: relative;
+  transition: transform 1s ease-out;
+}
+.emoji:hover {
+  transform: rotate(360deg);
+}
+.emoji_eyes,
+.emoji_mouth {
+  position: absolute;
+  top: 0;
+  left: 0;
+  display: block;
+  width: 100%;
+  height: 100%;
+}
+.mario {
+  margin: 4rem 0;
+  width: 68px;
+  height: 68px;
+  background-image: url('../images/mario-walk-n-jump-68.png');
 }
